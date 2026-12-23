@@ -1,14 +1,14 @@
-# 牌搭子 · JokerIndex
+# <img src="JokerIndex/assets/2x/icon.png" width="96" height="96" align="middle" alt=""> 牌搭子 · JokerIndex
 
 给《小丑牌》简体中文玩家的图鉴和随手查词工具。**找一张牌，看它和谁搭；读到陌生词，留在卡面上就能查。**
 
-[**下载 v2.1.1 安装包**](https://github.com/keemonzhou/Balatro-JokerIndex/releases/download/v2.1.1/JokerIndex-2.1.1.zip)　·　[版本记录](https://github.com/keemonzhou/Balatro-JokerIndex/releases)　·　[反馈问题](https://github.com/keemonzhou/Balatro-JokerIndex/issues)
+[**下载 v2.1.2 安装包**](https://github.com/keemonzhou/Balatro-JokerIndex/releases/download/v2.1.2/JokerIndex-2.1.2.zip)　·　[版本记录](https://github.com/keemonzhou/Balatro-JokerIndex/releases)　·　[反馈问题](https://github.com/keemonzhou/Balatro-JokerIndex/issues)
 
 ## 安装
 
 需要 [Lovely](https://github.com/ethangreen-dev/lovely-injector) 和 [Steamodded](https://github.com/Steamodded/smods)（≥ 26.829.0）。**不装 Cryptid 也能用。**
 
-1. 退出游戏，解压 `JokerIndex-2.1.1.zip`。把里面的 `JokerIndex` 文件夹放进 `%APPDATA%\Balatro\Mods`。
+1. 退出游戏，解压 `JokerIndex-2.1.2.zip`。把里面的 `JokerIndex` 文件夹放进 `%APPDATA%\Balatro\Mods`。
 2. 重启游戏，在模组列表里找到「牌搭子」，打开 **图鉴 → 小丑牌**。
 
 > 从「小丑助手」升级？先把旧版 `JokerIndex` 和独立的 `SelectedTooltipFix` 移到 Mods 目录外，不要同时装两份。
