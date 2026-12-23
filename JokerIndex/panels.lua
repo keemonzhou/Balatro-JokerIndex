@@ -245,7 +245,7 @@ return function(mod,book)
                 ref_table=mod.config,ref_value=key,callback=function() SMODS.save_mod_config(mod) end})
         end
         return {n=G.UIT.ROOT,config={align="cm",padding=0.09,colour=G.C.CLEAR},nodes={
-            row({text("小丑助手",0.44,G.C.WHITE,nil,true),text("内置 "..#book.terms.." 条",0.30,G.C.GOLD)},
+            row({text(mod.display_name,0.44,G.C.WHITE,nil,true),text("内置 "..#book.terms.." 条",0.30,G.C.GOLD)},
                 {padding=0.10,r=0.1,colour=p.head,emboss=0.05}),
             toggle("图鉴分类与联动","collection_enabled"),
             toggle("停留后固定说明","hover_read"),

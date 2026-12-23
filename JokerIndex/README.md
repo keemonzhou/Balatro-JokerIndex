@@ -1,4 +1,4 @@
-# 小丑助手 · JokerIndex
+# 牌搭子 · JokerIndex
 
 给《小丑牌》简体中文玩家的图鉴筛选与悬停百科。两个功能共用一个安装目录，可以分别开关。
 
@@ -7,7 +7,7 @@
 1. 先安装 Lovely 和 Steamodded（模组声明的最低版本为 `26.829.0`）。不要求安装 Cryptid。
 2. 退出游戏，把旧的 `JokerIndex` 和 `SelectedTooltipFix`（新手百科）移到 Mods 目录外备份。不要把备份留在 Mods 的子目录里。
 3. 解压发行包到 Mods 目录。Windows 下应能看到 `%APPDATA%\Balatro\Mods\JokerIndex\mod.json`，与 `main.lua` 在同一层。
-4. 启动游戏，在模组菜单中找到「小丑助手」。首次使用合并版时请重新选择百科偏好。
+4. 启动游戏，在模组菜单中找到「牌搭子」。首次使用合并版时请重新选择百科偏好。
 
 如果检测到旧版 SelectedTooltipFix 仍在加载，合并版只接管图鉴，避免两个模组同时控制说明框。
 
