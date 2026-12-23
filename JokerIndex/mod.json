@@ -1,0 +1,13 @@
+{
+  "id": "JokerIndex",
+  "name": "JokerIndex",
+  "display_name": "小丑助手",
+  "author": ["Local"],
+  "description": "图鉴按来源、稀有度和发现状态筛选。悬停计时查词，F6 打开新手百科。两项功能可独立设置。",
+  "prefix": "jidx",
+  "version": "2.1.0",
+  "main_file": "main.lua",
+  "priority": 150,
+  "badge_colour": "227D77",
+  "dependencies": ["Steamodded (>=26.829.0)"]
+}
